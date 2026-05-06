@@ -1,0 +1,455 @@
+.gallerySection {
+  padding: 118px 20px 130px;
+  background:
+    linear-gradient(180deg, var(--bg-dark), rgba(10, 9, 8, 0.98) 34%, var(--bg-darker));
+  position: relative;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.header {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 40px;
+  align-items: end;
+  margin-bottom: 46px;
+}
+
+.subtitle {
+  color: var(--color-gold);
+  font-size: 0.8rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 800;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.title {
+  font-size: 3.35rem;
+  line-height: 1.05;
+  color: var(--color-ivory);
+  max-width: 720px;
+}
+
+.header p {
+  color: rgba(253, 252, 240, 0.66);
+  line-height: 1.8;
+  font-size: 1.02rem;
+}
+
+.filterPanel {
+  display: grid;
+  gap: 18px;
+  padding: 18px;
+  margin-bottom: 34px;
+  border: var(--glass-border);
+  background: rgba(255, 255, 255, 0.035);
+  backdrop-filter: blur(18px);
+}
+
+.searchControl {
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 16px;
+  border: var(--glass-border);
+  color: var(--color-gold);
+  background: rgba(0, 0, 0, 0.22);
+}
+
+.searchControl input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  color: var(--color-ivory);
+  background: transparent;
+  font-size: 1rem;
+}
+
+.searchControl input::placeholder {
+  color: rgba(253, 252, 240, 0.42);
+}
+
+.selectGroup {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.selectGroup label {
+  display: grid;
+  gap: 8px;
+  color: rgba(253, 252, 240, 0.62);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 800;
+}
+
+.selectGroup select {
+  min-height: 48px;
+  border: var(--glass-border);
+  color: var(--color-ivory);
+  background: var(--bg-panel);
+  padding: 0 12px;
+  outline: 0;
+}
+
+.rangeRow {
+  display: grid;
+  grid-template-columns: minmax(250px, 0.55fr) 1fr;
+  gap: 18px;
+  align-items: center;
+}
+
+.rangeRow span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(253, 252, 240, 0.72);
+  font-size: 0.9rem;
+}
+
+.rangeRow strong {
+  color: var(--color-gold-light);
+}
+
+.rangeRow input {
+  width: 100%;
+  accent-color: var(--color-gold);
+}
+
+.filterFooter {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  padding-top: 14px;
+  border-top: var(--glass-border);
+  color: rgba(253, 252, 240, 0.64);
+  font-size: 0.88rem;
+}
+
+.filterFooter button,
+.compareBar button,
+.emptyState button,
+.submitQuote {
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 16px;
+  color: var(--bg-dark);
+  background: var(--color-gold);
+  font-weight: 800;
+  border-radius: var(--radius-md);
+}
+
+.compareActions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.compareBar {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: center;
+  margin-bottom: 28px;
+  padding: 16px 18px;
+  border: 1px solid rgba(214, 180, 104, 0.32);
+  background: linear-gradient(90deg, rgba(214, 180, 104, 0.12), rgba(255, 255, 255, 0.035));
+}
+
+.compareBar strong,
+.compareBar span {
+  display: block;
+}
+
+.compareBar strong {
+  color: var(--color-gold-light);
+  margin-bottom: 4px;
+}
+
+.compareBar span {
+  color: rgba(253, 252, 240, 0.64);
+  font-size: 0.86rem;
+}
+
+.compareBar button {
+  color: var(--color-ivory);
+  background: rgba(255, 255, 255, 0.06);
+  border: var(--glass-border);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 28px;
+}
+
+.skeleton {
+  min-height: 620px;
+  border: var(--glass-border);
+  background:
+    linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.065), transparent),
+    rgba(255, 255, 255, 0.035);
+  background-size: 240% 100%;
+  animation: shimmer 1.6s infinite;
+}
+
+.emptyState {
+  margin-top: 40px;
+  padding: 46px 24px;
+  text-align: center;
+  border: var(--glass-border);
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.emptyState svg {
+  color: var(--color-gold);
+}
+
+.emptyState h3 {
+  margin: 12px 0 8px;
+  font-size: 1.8rem;
+}
+
+.emptyState p {
+  color: rgba(253, 252, 240, 0.64);
+  margin-bottom: 20px;
+}
+
+.modalBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(4, 4, 3, 0.74);
+  backdrop-filter: blur(14px);
+}
+
+.quoteModal {
+  width: min(640px, 100%);
+  position: relative;
+  padding: 30px;
+  background: rgba(13, 11, 9, 0.97);
+  border: var(--glass-border);
+  box-shadow: var(--soft-shadow);
+}
+
+.compareModal {
+  width: min(920px, 100%);
+  max-height: min(760px, calc(100vh - 40px));
+  overflow: auto;
+  position: relative;
+  padding: 30px;
+  background: rgba(13, 11, 9, 0.97);
+  border: var(--glass-border);
+  box-shadow: var(--soft-shadow);
+}
+
+.closeModal {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-ivory);
+  border: var(--glass-border);
+}
+
+.modalKicker {
+  display: block;
+  color: var(--color-gold);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.72rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.quoteModal h3 {
+  font-size: 2.2rem;
+  margin-right: 42px;
+}
+
+.compareModal h3 {
+  font-size: 2.2rem;
+  margin: 0 42px 22px 0;
+}
+
+.compareTable {
+  min-width: 680px;
+  display: grid;
+  gap: 1px;
+  border: var(--glass-border);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.compareHead,
+.compareRow {
+  display: grid;
+  grid-template-columns: 150px repeat(var(--compare-count), minmax(150px, 1fr));
+  gap: 1px;
+}
+
+.compareHead > *,
+.compareRow > * {
+  padding: 14px;
+  background: rgba(8, 7, 6, 0.86);
+}
+
+.compareHead span,
+.compareRow span {
+  color: var(--color-gold);
+  font-size: 0.78rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.compareHead strong {
+  color: var(--color-ivory);
+  line-height: 1.35;
+}
+
+.compareRow p {
+  color: rgba(253, 252, 240, 0.72);
+  line-height: 1.55;
+  margin: 0;
+}
+
+.quoteModal p {
+  color: rgba(253, 252, 240, 0.64);
+  margin: 10px 0 22px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.quoteModal input,
+.quoteModal select,
+.quoteModal textarea {
+  width: 100%;
+  border: var(--glass-border);
+  color: var(--color-ivory);
+  background: rgba(255, 255, 255, 0.04);
+  outline: 0;
+  padding: 0 14px;
+}
+
+.quoteModal input,
+.quoteModal select {
+  height: 48px;
+}
+
+.quoteModal textarea {
+  margin-top: 12px;
+  padding-top: 14px;
+  resize: vertical;
+}
+
+.submitQuote {
+  width: 100%;
+  margin-top: 14px;
+  min-height: 52px;
+}
+
+.sentState {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+  padding: 24px;
+  border: 1px solid rgba(214, 180, 104, 0.26);
+  color: rgba(253, 252, 240, 0.72);
+  background: rgba(214, 180, 104, 0.08);
+}
+
+.sentState svg,
+.sentState strong {
+  color: var(--color-gold-light);
+}
+
+@keyframes shimmer {
+  to {
+    background-position: -240% 0;
+  }
+}
+
+@media (max-width: 1024px) {
+  .header {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .title {
+    font-size: 2.65rem;
+  }
+
+  .selectGroup,
+  .rangeRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .gallerySection {
+    padding: 84px 14px 96px;
+  }
+
+  .title {
+    font-size: 2.15rem;
+  }
+
+  .filterPanel {
+    padding: 14px;
+  }
+
+  .filterFooter,
+  .compareBar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .compareActions {
+    justify-content: stretch;
+  }
+
+  .compareActions button {
+    flex: 1;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .quoteModal {
+    padding: 24px 18px;
+  }
+
+  .quoteModal h3 {
+    font-size: 1.8rem;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+}

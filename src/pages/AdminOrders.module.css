@@ -1,0 +1,359 @@
+.ordersPage {
+  width: 100%;
+}
+
+.header {
+  margin-bottom: 30px;
+}
+
+.header h2 {
+  margin: 0 0 20px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filterBtn {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+  transition: all 0.3s ease;
+  color: #666;
+}
+
+.filterBtn:hover {
+  border-color: #d4af37;
+  color: #d4af37;
+}
+
+.filterBtn.active {
+  background: linear-gradient(135deg, #d4af37 0%, #ffd700 100%);
+  color: #1a1a1a;
+  border-color: #d4af37;
+}
+
+.ordersGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 20px;
+}
+
+.orderCard {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.orderCard:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+.cardHeader {
+  padding: 20px;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.cardHeader h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #1a1a1a;
+  font-weight: 700;
+}
+
+.cardHeader p {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #999;
+}
+
+.statusBadge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.statusBadge.Chờxácnhận {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.statusBadge.Đãxácnhận {
+  background: #cfe2ff;
+  color: #084298;
+}
+
+.statusBadge.Đanggiao {
+  background: #cff4fc;
+  color: #055160;
+}
+
+.statusBadge.Đãgiao {
+  background: #d1e7dd;
+  color: #0f5132;
+}
+
+.statusBadge.Đãhủy {
+  background: #f8d7da;
+  color: #842029;
+}
+
+.cardBody {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.info p,
+.items p {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: #666;
+}
+
+.info strong,
+.items strong {
+  color: #1a1a1a;
+  font-weight: 700;
+}
+
+.items ul {
+  margin: 8px 0 0;
+  padding-left: 20px;
+  font-size: 13px;
+  color: #666;
+}
+
+.items li {
+  margin-bottom: 4px;
+}
+
+.footer {
+  padding-top: 15px;
+  border-top: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.footer strong {
+  color: #1a1a1a;
+  font-weight: 700;
+}
+
+.footer span {
+  color: #d4af37;
+  font-weight: 700;
+}
+
+.footer span.Chưathanhtoan {
+  color: #ff6b6b;
+}
+
+.footer span.Đãthanhtoan {
+  color: #51cf66;
+}
+
+.detailBtn {
+  background: linear-gradient(135deg, #d4af37 0%, #ffd700 100%);
+  color: #1a1a1a;
+  border: none;
+  padding: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.detailBtn:hover {
+  filter: brightness(1.1);
+}
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: white;
+  border-radius: 12px;
+  max-width: 700px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.modalHeader {
+  padding: 20px;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  background: white;
+}
+
+.modalHeader h3 {
+  margin: 0;
+  font-size: 20px;
+  color: #1a1a1a;
+}
+
+.closeBtn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #999;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.closeBtn:hover {
+  background: #f5f5f5;
+  color: #1a1a1a;
+}
+
+.modalBody {
+  padding: 20px;
+}
+
+.modalBody section {
+  margin-bottom: 25px;
+}
+
+.modalBody h4 {
+  margin: 0 0 15px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a1a;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 10px;
+}
+
+.modalBody p {
+  margin: 10px 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.modalBody strong {
+  color: #1a1a1a;
+  font-weight: 700;
+}
+
+.itemsTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+.itemsTable thead {
+  background: #f5f5f5;
+}
+
+.itemsTable th {
+  padding: 10px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 700;
+  color: #666;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.itemsTable td {
+  padding: 10px;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 13px;
+  color: #666;
+}
+
+.totalAmount {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #f5f5f5;
+  border-radius: 6px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.totalAmount span {
+  color: #d4af37;
+}
+
+.statusButtons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+.statusBtn {
+  padding: 10px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 12px;
+  transition: all 0.3s ease;
+  color: #666;
+}
+
+.statusBtn:hover {
+  border-color: #d4af37;
+  color: #d4af37;
+}
+
+.statusBtn.active {
+  background: linear-gradient(135deg, #d4af37 0%, #ffd700 100%);
+  color: #1a1a1a;
+  border-color: #d4af37;
+}
+
+@media (max-width: 768px) {
+  .ordersGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .modal {
+    width: 95%;
+  }
+}

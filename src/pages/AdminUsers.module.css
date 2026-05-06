@@ -1,0 +1,121 @@
+.usersPage {
+  width: 100%;
+}
+
+.usersPage h2 {
+  margin: 0 0 30px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.usersTable {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.usersTable table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.usersTable thead {
+  background: #f5f5f5;
+}
+
+.usersTable th {
+  padding: 16px;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 700;
+  color: #666;
+  border-bottom: 2px solid #e0e0e0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.usersTable td {
+  padding: 16px;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 14px;
+  color: #1a1a1a;
+}
+
+.usersTable tbody tr:hover {
+  background: #f9f9f9;
+}
+
+.userName {
+  font-weight: 600;
+}
+
+.roleBadge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.roleBadge.admin {
+  background: #e7d4b8;
+  color: #5c4033;
+}
+
+.roleBadge.customer {
+  background: #d1e7dd;
+  color: #0f5132;
+}
+
+.date {
+  color: #999;
+  font-size: 13px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.promoteBtn,
+.demoteBtn {
+  background: none;
+  border: 1px solid #ddd;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 12px;
+  transition: all 0.3s ease;
+  color: #666;
+}
+
+.promoteBtn:hover {
+  border-color: #51cf66;
+  color: #51cf66;
+  background: rgba(81, 207, 102, 0.05);
+}
+
+.demoteBtn:hover {
+  border-color: #ff6b6b;
+  color: #ff6b6b;
+  background: rgba(255, 107, 107, 0.05);
+}
+
+@media (max-width: 768px) {
+  .usersTable {
+    overflow-x: auto;
+  }
+
+  .usersTable table {
+    min-width: 700px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}

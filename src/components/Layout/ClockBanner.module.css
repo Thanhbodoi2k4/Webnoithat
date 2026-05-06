@@ -1,0 +1,99 @@
+.clockSection {
+  padding: 100px 20px;
+  background-color: var(--bg-dark);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.clockSection::before {
+  content: '';
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, hsla(41, 48%, 56%, 0.1) 0%, transparent 70%);
+  top: -150px;
+  right: -50px;
+  z-index: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  z-index: 1;
+}
+
+.clockWrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.glassCard {
+  background: hsla(0, 0%, 100%, 0.02);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: var(--glass-border);
+  padding: 60px;
+  border-radius: var(--radius-lg);
+  text-align: center;
+  max-width: 700px;
+  width: 100%;
+  box-shadow: var(--soft-shadow);
+  position: relative;
+}
+
+.timeLabel {
+  font-size: 0.8rem;
+  letter-spacing: 0.5em;
+  color: var(--color-gold);
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.digitalClock {
+  font-family: var(--font-body);
+  font-size: 5rem;
+  font-weight: 200;
+  color: var(--color-ivory);
+  letter-spacing: 0.1em;
+  margin-bottom: 30px;
+}
+
+.divider {
+  width: 40px;
+  height: 2px;
+  background: var(--color-gold);
+  margin: 0 auto 30px;
+}
+
+.philosophicalQuote {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  font-style: italic;
+  line-height: 1.5;
+  color: rgba(253, 252, 240, 0.9);
+  margin-bottom: 30px;
+}
+
+.brandSignature {
+  font-size: 0.9rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: rgba(253, 252, 240, 0.4);
+}
+
+@media (max-width: 768px) {
+  .digitalClock {
+    font-size: 3rem;
+  }
+  
+  .glassCard {
+    padding: 40px 20px;
+  }
+  
+  .philosophicalQuote {
+    font-size: 1.4rem;
+  }
+}

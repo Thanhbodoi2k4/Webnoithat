@@ -1,0 +1,428 @@
+.studioSection {
+  padding: 118px 20px 110px;
+  background:
+    linear-gradient(180deg, rgba(8, 7, 6, 0.98), rgba(13, 12, 10, 0.98) 48%, var(--bg-dark));
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.header {
+  display: grid;
+  grid-template-columns: minmax(360px, 0.9fr) minmax(320px, 0.72fr);
+  gap: 48px;
+  align-items: end;
+  margin-bottom: 46px;
+}
+
+.header span,
+.processHeader span,
+.contactInfo > span {
+  display: block;
+  color: var(--color-gold);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.78rem;
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+
+.header h2,
+.processHeader h2,
+.contactInfo h2 {
+  font-size: 3.25rem;
+  line-height: 1.05;
+  color: var(--color-ivory);
+}
+
+.header p,
+.contactInfo p {
+  color: rgba(253, 252, 240, 0.66);
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+.studioBoard {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(420px, 0.95fr);
+  min-height: 640px;
+  border: var(--glass-border);
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.visualPanel {
+  position: relative;
+  overflow: hidden;
+  min-height: 640px;
+}
+
+.visualPanel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.74) contrast(1.08) saturate(1.08);
+}
+
+.visualPanel::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(6, 6, 5, 0.82), rgba(6, 6, 5, 0.06));
+}
+
+.visualOverlay {
+  position: absolute;
+  left: 28px;
+  right: 28px;
+  bottom: 28px;
+  z-index: 2;
+  display: grid;
+  gap: 8px;
+  padding: 20px;
+  border: var(--glass-border);
+  background: rgba(7, 7, 6, 0.62);
+  backdrop-filter: blur(18px);
+}
+
+.visualOverlay svg {
+  color: var(--color-gold);
+}
+
+.visualOverlay strong {
+  font-size: 1.5rem;
+}
+
+.visualOverlay span {
+  color: var(--color-gold-light);
+  font-weight: 900;
+}
+
+.controlPanel {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.roomTabs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.roomTabs button {
+  min-height: 54px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: rgba(253, 252, 240, 0.72);
+  border: var(--glass-border);
+  background: rgba(255, 255, 255, 0.035);
+  font-weight: 800;
+}
+
+.roomTabs button:hover,
+.roomTabs .activeTab {
+  color: var(--bg-dark);
+  background: var(--color-gold);
+  border-color: var(--color-gold);
+}
+
+.scopeList {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.scopeList span {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 12px;
+  color: rgba(253, 252, 240, 0.72);
+  border: var(--glass-border);
+  background: rgba(0, 0, 0, 0.16);
+  line-height: 1.45;
+  font-size: 0.88rem;
+}
+
+.scopeList svg {
+  color: var(--color-gold);
+  flex: 0 0 auto;
+}
+
+.blockTitle {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--color-gold-light);
+  font-weight: 900;
+  margin-bottom: 14px;
+}
+
+.paletteGrid {
+  display: grid;
+  gap: 10px;
+}
+
+.paletteGrid button {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  min-height: 56px;
+  padding: 0 14px;
+  color: var(--color-ivory);
+  border: var(--glass-border);
+  background: rgba(255, 255, 255, 0.035);
+  text-align: left;
+}
+
+.paletteGrid .activePalette {
+  border-color: rgba(214, 180, 104, 0.7);
+  background: rgba(214, 180, 104, 0.1);
+}
+
+.paletteGrid i {
+  display: flex;
+  gap: 5px;
+  font-style: normal;
+}
+
+.paletteGrid b {
+  width: 20px;
+  height: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+}
+
+.investment {
+  display: grid;
+  gap: 14px;
+  color: rgba(253, 252, 240, 0.72);
+  font-weight: 800;
+}
+
+.investment span {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.investment strong {
+  color: var(--color-gold-light);
+}
+
+.investment input {
+  width: 100%;
+  accent-color: var(--color-gold);
+}
+
+.serviceGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1px;
+  margin: 80px 0;
+  border: var(--glass-border);
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.serviceItem {
+  min-height: 250px;
+  padding: 24px;
+  background: rgba(8, 7, 6, 0.72);
+}
+
+.serviceItem svg {
+  color: var(--color-gold);
+  margin-bottom: 20px;
+}
+
+.serviceItem h3 {
+  font-size: 1.22rem;
+  margin-bottom: 12px;
+}
+
+.serviceItem p,
+.processGrid p {
+  color: rgba(253, 252, 240, 0.62);
+  line-height: 1.7;
+  font-size: 0.9rem;
+}
+
+.processSection {
+  padding-top: 30px;
+}
+
+.processHeader {
+  margin-bottom: 30px;
+}
+
+.processGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  border: var(--glass-border);
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.processGrid div {
+  padding: 28px;
+  background: rgba(8, 7, 6, 0.74);
+}
+
+.processGrid strong {
+  display: block;
+  color: rgba(214, 180, 104, 0.34);
+  font-family: var(--font-heading);
+  font-size: 4rem;
+  line-height: 1;
+  margin-bottom: 14px;
+}
+
+.processGrid h3 {
+  font-size: 1.35rem;
+  margin-bottom: 10px;
+}
+
+.contactSection {
+  display: grid;
+  grid-template-columns: minmax(360px, 0.86fr) minmax(360px, 0.72fr);
+  gap: 40px;
+  margin-top: 90px;
+  padding: 34px;
+  border: var(--glass-border);
+  background:
+    linear-gradient(135deg, rgba(214, 180, 104, 0.1), rgba(255, 255, 255, 0.035)),
+    rgba(8, 7, 6, 0.76);
+}
+
+.contactRows {
+  display: grid;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.contactRows span {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: rgba(253, 252, 240, 0.72);
+}
+
+.contactRows svg {
+  color: var(--color-gold);
+}
+
+.contactForm {
+  display: grid;
+  gap: 12px;
+}
+
+.contactForm input,
+.contactForm select,
+.contactForm textarea {
+  width: 100%;
+  border: var(--glass-border);
+  background: rgba(0, 0, 0, 0.2);
+  color: var(--color-ivory);
+  outline: 0;
+  padding: 0 14px;
+}
+
+.contactForm input,
+.contactForm select {
+  min-height: 50px;
+}
+
+.contactForm textarea {
+  padding-top: 14px;
+  resize: vertical;
+}
+
+.contactForm button {
+  min-height: 52px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: var(--bg-dark);
+  background: var(--color-gold);
+  font-weight: 900;
+}
+
+.formDone {
+  min-height: 260px;
+  display: grid;
+  align-content: center;
+  gap: 10px;
+  padding: 24px;
+  border: 1px solid rgba(214, 180, 104, 0.3);
+  background: rgba(214, 180, 104, 0.08);
+}
+
+.formDone svg,
+.formDone strong {
+  color: var(--color-gold-light);
+}
+
+.formDone span {
+  color: rgba(253, 252, 240, 0.68);
+  line-height: 1.6;
+}
+
+@media (max-width: 1180px) {
+  .header,
+  .studioBoard,
+  .contactSection {
+    grid-template-columns: 1fr;
+  }
+
+  .serviceGrid,
+  .processGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .studioSection {
+    padding: 84px 14px 92px;
+  }
+
+  .header {
+    gap: 20px;
+    margin-bottom: 32px;
+  }
+
+  .header h2,
+  .processHeader h2,
+  .contactInfo h2 {
+    font-size: 2.15rem;
+  }
+
+  .studioBoard,
+  .visualPanel {
+    min-height: 0;
+  }
+
+  .visualPanel {
+    aspect-ratio: 4 / 5;
+  }
+
+  .controlPanel {
+    padding: 18px;
+  }
+
+  .roomTabs,
+  .scopeList,
+  .serviceGrid,
+  .processGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .contactSection {
+    padding: 22px;
+  }
+}
